@@ -27,8 +27,8 @@
 
 当前版本 [v1.0.0](https://github.com/tutu-cmyk/time_table_plan/releases/tag/v1.0.0) 提供两种安装方式：
 
-- [托盘倒计时 Setup 1.0.0.exe](https://github.com/tutu-cmyk/time_table_plan/releases/download/v1.0.0/%E6%89%98%E7%9B%98%E5%80%92%E8%AE%A1%E6%97%B6%20Setup%201.0.0.exe)：NSIS 安装包，可自定义安装目录并创建桌面快捷方式。
-- [托盘倒计时 1.0.0.exe](https://github.com/tutu-cmyk/time_table_plan/releases/download/v1.0.0/%E6%89%98%E7%9B%98%E5%80%92%E8%AE%A1%E6%97%B6%201.0.0.exe)：免安装便携版，双击直接运行。
+- [TrayCountdown-Setup-1.0.0.exe](https://github.com/tutu-cmyk/time_table_plan/releases/download/v1.0.0/TrayCountdown-Setup-1.0.0.exe)：NSIS 安装包（原 `托盘倒计时 Setup 1.0.0.exe`），可自定义安装目录并创建桌面快捷方式。
+- [TrayCountdown-Portable-1.0.0.exe](https://github.com/tutu-cmyk/time_table_plan/releases/download/v1.0.0/TrayCountdown-Portable-1.0.0.exe)：免安装便携版（原 `托盘倒计时 1.0.0.exe`），双击直接运行。
 
 适用于 Windows 10（1809+）/ Windows 11 x64。
 
