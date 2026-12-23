@@ -1,0 +1,59 @@
+{
+  "name": "tray-countdown",
+  "version": "1.0.0",
+  "description": "托盘倒计时：常驻系统托盘的隐形倒计时工具",
+  "main": "src/main.js",
+  "private": true,
+  "author": "Tray Countdown",
+  "scripts": {
+    "start": "electron .",
+    "assets": "node scripts/gen-assets.js",
+    "test": "node --test \"test/**/*.test.js\"",
+    "build:win": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "build": {
+    "appId": "com.traycountdown.app",
+    "productName": "托盘倒计时",
+    "asar": true,
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "icon": "assets/icon.png",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "托盘倒计时"
+    }
+  }
+}
