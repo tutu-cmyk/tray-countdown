@@ -20,7 +20,7 @@
   },
   "build": {
     "appId": "com.traycountdown.app",
-    "productName": "托盘倒计时",
+    "productName": "tray-countdown",
     "asar": true,
     "files": [
       "src/**/*",

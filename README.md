@@ -23,12 +23,12 @@
 
 ## 下载与安装
 
-前往 GitHub Releases 页面下载最新版本：[**Releases · tutu-cmyk/time_table_plan**](https://github.com/tutu-cmyk/time_table_plan/releases)
+前往 GitHub Releases 页面下载最新版本：[**Releases · tutu-cmyk/tray-countdown**](https://github.com/tutu-cmyk/tray-countdown/releases)
 
-当前版本 [v1.0.0](https://github.com/tutu-cmyk/time_table_plan/releases/tag/v1.0.0) 提供两种安装方式：
+当前版本 [v1.0.0](https://github.com/tutu-cmyk/tray-countdown/releases/tag/v1.0.0) 提供两种安装方式：
 
-- [TrayCountdown-Setup-1.0.0.exe](https://github.com/tutu-cmyk/time_table_plan/releases/download/v1.0.0/TrayCountdown-Setup-1.0.0.exe)：NSIS 安装包（原 `托盘倒计时 Setup 1.0.0.exe`），可自定义安装目录并创建桌面快捷方式。
-- [TrayCountdown-Portable-1.0.0.exe](https://github.com/tutu-cmyk/time_table_plan/releases/download/v1.0.0/TrayCountdown-Portable-1.0.0.exe)：免安装便携版（原 `托盘倒计时 1.0.0.exe`），双击直接运行。
+- [TrayCountdown-Setup-1.0.0.exe](https://github.com/tutu-cmyk/tray-countdown/releases/download/v1.0.0/TrayCountdown-Setup-1.0.0.exe)：NSIS 安装包（原 `托盘倒计时 Setup 1.0.0.exe`），可自定义安装目录并创建桌面快捷方式。
+- [TrayCountdown-Portable-1.0.0.exe](https://github.com/tutu-cmyk/tray-countdown/releases/download/v1.0.0/TrayCountdown-Portable-1.0.0.exe)：免安装便携版（原 `托盘倒计时 1.0.0.exe`），双击直接运行。
 
 适用于 Windows 10（1809+）/ Windows 11 x64。
 
